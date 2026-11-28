@@ -1,0 +1,3 @@
+interface:
+  display_name: "DIER 亚马逊视觉需求素材搬运"
+  short_description: "从 DIER 视觉需求网页下载原图并按 SKU 归档共享盘素材"
